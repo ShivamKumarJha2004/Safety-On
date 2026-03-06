@@ -1,0 +1,82 @@
+{
+  "a75907aa-bada-41bf-9b30-fae0c4df3e35": {
+    "id": "a75907aa-bada-41bf-9b30-fae0c4df3e35",
+    "filename": "video-management/file_d8tn8i",
+    "originalName": "sample-5s.mp4",
+    "mimeType": "video/mp4",
+    "size": 2848208,
+    "url": "https://res.cloudinary.com/didkrwhbu/video/upload/v1772539124/video-management/file_d8tn8i.mp4",
+    "uploadedAt": "2026-03-03T11:58:44.916Z",
+    "type": "cloud"
+  },
+  "19c347ac-d06c-4b00-97a2-1910857e83d6": {
+    "id": "19c347ac-d06c-4b00-97a2-1910857e83d6",
+    "filename": "video-management/file_xw5dzi",
+    "originalName": "sample-5s.mp4",
+    "mimeType": "video/mp4",
+    "size": 2848208,
+    "url": "https://res.cloudinary.com/didkrwhbu/video/upload/v1772539179/video-management/file_xw5dzi.mp4",
+    "uploadedAt": "2026-03-03T11:59:40.473Z",
+    "type": "cloud"
+  },
+  "0dbdcca8-8c64-4670-827d-52563c196d41": {
+    "id": "0dbdcca8-8c64-4670-827d-52563c196d41",
+    "filename": "video-management/file_rypjed",
+    "originalName": "sample-5s.mp4",
+    "mimeType": "video/mp4",
+    "size": 2848208,
+    "url": "https://res.cloudinary.com/didkrwhbu/video/upload/v1772539181/video-management/file_rypjed.mp4",
+    "uploadedAt": "2026-03-03T11:59:42.201Z",
+    "type": "cloud"
+  },
+  "c3359172-90f9-462b-981e-0532046e8203": {
+    "id": "c3359172-90f9-462b-981e-0532046e8203",
+    "filename": "video-management/file_atqexj",
+    "originalName": "sample-5s.mp4",
+    "mimeType": "video/mp4",
+    "size": 2848208,
+    "url": "https://res.cloudinary.com/didkrwhbu/video/upload/v1772539404/video-management/file_atqexj.mp4",
+    "uploadedAt": "2026-03-03T12:03:26.276Z",
+    "type": "cloud"
+  },
+  "2c525a55-3eb9-4914-8bc7-cd7f9574b187": {
+    "id": "2c525a55-3eb9-4914-8bc7-cd7f9574b187",
+    "filename": "video-management/file_yduljg",
+    "originalName": "sample-5s.mp4",
+    "mimeType": "video/mp4",
+    "size": 2848208,
+    "url": "https://res.cloudinary.com/didkrwhbu/video/upload/v1772539407/video-management/file_yduljg.mp4",
+    "uploadedAt": "2026-03-03T12:03:28.127Z",
+    "type": "cloud"
+  },
+  "64a5e724-0c7c-4e8e-98b3-9c8dac42222e": {
+    "id": "64a5e724-0c7c-4e8e-98b3-9c8dac42222e",
+    "filename": "video-management/file_pbfmx5",
+    "originalName": "sample-5s.mp4",
+    "mimeType": "video/mp4",
+    "size": 2848208,
+    "url": "https://res.cloudinary.com/didkrwhbu/video/upload/v1772539559/video-management/file_pbfmx5.mp4",
+    "uploadedAt": "2026-03-03T12:06:00.964Z",
+    "type": "cloud"
+  },
+  "baf351a9-2924-40bc-b03d-f2a903964861": {
+    "id": "baf351a9-2924-40bc-b03d-f2a903964861",
+    "filename": "video-management/file",
+    "originalName": "sample-5s.mp4",
+    "mimeType": "video/mp4",
+    "size": 2848208,
+    "url": "https://res.cloudinary.com/didkrwhbu/video/upload/v1772539667/video-management/file.mp4",
+    "uploadedAt": "2026-03-03T12:07:49.293Z",
+    "type": "cloud"
+  },
+  "b926874c-e5aa-4194-89e4-ef4810973d8f": {
+    "id": "b926874c-e5aa-4194-89e4-ef4810973d8f",
+    "filename": "video-management/sample-5s",
+    "originalName": "sample-5s.mp4",
+    "mimeType": "video/mp4",
+    "size": 2848208,
+    "url": "https://res.cloudinary.com/didkrwhbu/video/upload/v1772540060/video-management/sample-5s.mp4",
+    "uploadedAt": "2026-03-03T12:14:21.992Z",
+    "type": "cloud"
+  }
+}

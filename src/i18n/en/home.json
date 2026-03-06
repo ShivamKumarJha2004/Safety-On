@@ -1,0 +1,11 @@
+{
+    "data": {
+        "success": "Home data retrieved successfully"
+    },
+    "events": {
+        "success": "Home events retrieved successfully"
+    },
+    "tournaments": {
+        "success": "Home tournaments retrieved successfully"
+    }
+} 

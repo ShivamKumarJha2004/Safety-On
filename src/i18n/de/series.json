@@ -1,0 +1,14 @@
+{
+    "validation": {
+        "not_found": "Serie nicht gefunden",
+        "name_exists": "Serienname existiert bereits"
+    },
+    "create": {
+        "success": "Serie erfolgreich erstellt",
+        "error": "Fehler beim Erstellen der Serie"
+    },
+    "get": {
+        "success": "Serie erfolgreich abgerufen",
+        "error": "Fehler beim Abrufen der Serie"
+    }
+} 

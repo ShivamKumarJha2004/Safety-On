@@ -1,0 +1,201 @@
+{
+    "REGISTERED_SUCCESS": "Registered successfully",
+    "REGISTER_SUCCESS": "Registration completed successfully",
+    "LOGIN_SUCCESS": "Login successful",
+    "MISSING_REQUIRED_FIELDS_FOR_REGISTRATION": "Email, name, and loginType are required for new user registration",
+    "LOG_OUT_SUCCESS": "Logged out successfully",
+    "USER_EXISTS": "You're already registered, please login",
+    "EMAIL_NOT_FOUND": "Email not found",
+    "USER_NOT_FOUND": "User not found",
+    "USER_NOT_VERIFIED": "User not verified",
+    "EMAIL_NOT_VERIFIED": "Email address has not been verified. Please check your email for verification instructions.",
+    "PASS_NOT_MATH": "You're entered password is not matched with this email. Please enter the correct password.",
+    "WRONG_OTP": "You're entered wrong otp",
+    "INVALID_OTP": "Invalid OTP code. Please check and try again.",
+    "VERIFIED_SUCCESS": "You're account verified successfully",
+    "OTP_VERIFIED": "OTP verified successfully",
+    "USER_ALREADY_VERIFIED": "User already verified",
+    "CODE_SENT": "Temporary password has been sent to your email",
+    "OTP_SENT": "OTP sent successfully to your email",
+    "OTP_EXPIRED": "OTP has expired. Please request a new one.",
+    "MAX_OTP_ATTEMPTS": "Maximum OTP attempts reached. Please try again later.",
+    "VERIFICATION_LINK_SENT": "Verification link has sent successfully",
+    "PASS_CHANGED": "Password changed successfully",
+    "UNAUTHORIZED": "Unauthorized",
+    "ACCESS_DENIED": "Access denied",
+    "FORBIDDEN": "Access forbidden. You don't have permission to perform this action.",
+    "INVALID_CREDENTIALS": "Invalid email or password. Please check your credentials and try again.",
+    "WRONG_OLD_PASSWORD": "Wrong password! Please make sure that you have entered the old password.",
+    "CHANGE_PASSWORD_SUCCESSFUL": "Password changed successfully",
+    "PASS_CHANGE_ER": "You're already changed the password, if you forgot the password then please use the otp and reset the password",
+    "INVALIDTOKEN": "Invalid token",
+    "EMAIL_LOGIN": "Only Email login Allowed",
+    "SOMETHING_WENT_WRONG": "Something went wrong",
+    "DATA_F_SUCC": "Data fetched successfully",
+    "DATA_DELETED_SUCCESS": "Data deleted successfully",
+    "REQUEST_WAS_SUCCESSFUL": "Request was successful",
+    "ADDED_SUCCESSFULLY": "Added successfully",
+    "DATA_UPDATED": "Data updated successfully",
+    "ITEMS_CREATE_SUCCESS": "Items created successfully",
+    "STATUS_CHANGED_SUCCESS": "Status changed successfully",
+    "OWNER_REMOVED_SUCCESS": "Owner removed successfully",
+    "RESTAURANT_SYNC": "Restaurant sync Started",
+    "IMAGE_REQUIRED": "Image is required",
+    "FILE_IS_REQUIRED": "File is required",
+    "NAME_OR_IMAGE_REQUIRED": "Name or image is required",
+    "SOMETHING_WRONG": "Something went wrong",
+    "PROFILE_UPDATE": "Profile updated successfully.",
+    "VERIFICATION_LINK_EXPIRED": "Verification link expired",
+    "SUBSCRIPTION_PURCHASED": "Subscription purchased successfully",
+    "PLAN_NOT_FOUND": "Plan not found",
+    "PASS_NOT_MATCH": "Invalid password",
+    "PASSWORD_RESET_SUCCESS": "Password successfully reset",
+    "PASSWORDS_DO_NOT_MATCH": "Passwords do not match",
+    "OTP_INVALID": "Invalid OTP",
+    "INTERNAL_SERVER_ERROR": "Internal server error occurred",
+    "INVALID_VERFICATION": "Invalid Verification",
+    "DOCUMENT_UPLOADED": "Document uploaded successfully",
+    "BILLING_ADDRESS_UPDATED": "Billing address updated successfully",
+    "STRIPE_CUSTOMER_NOT_FOUND": "Stripe customer not found",
+    "INVALID_BILLING_ADDRESS": "Invalid billing address details",
+    "ADDRESS_LINE1_REQUIRED": "Address line 1 is required",
+    "CITY_REQUIRED": "City is required",
+    "STATE_REQUIRED": "State is required",
+    "POSTAL_CODE_REQUIRED": "Postal code is required",
+    "COUNTRY_REQUIRED": "Country is required",
+    "COUNTRY_CODE_INVALID": "Country must be a valid 2-letter code",
+    "INVOICE_LIST_SUCCESS": "Invoice list fetched successfully",
+    "NO_INVOICES_FOUND": "No invoices found for this customer",
+    "EMAIL_CHANGE_VERIFICATION_SENT": "Verification email sent to your current email address",
+    "EMAIL_ALREADY_EXISTS": "This email is already registered.",
+    "INVALID_PASSWORD": "Invalid password",
+    "EMAIL_CHANGE_VERIFIED": "Email address changed successfully",
+    "EMAIL_CHANGE_LINK_EXPIRED": "Email change verification link has expired",
+    "INVALID_CURRENT_PASSWORD": "The current password is incorrect",
+    "PASSWORD_CHANGE_VERIFICATION_SENT": "A verification email has been sent to confirm your password change",
+    "PASSWORD_CHANGE_LINK_EXPIRED": "The password change verification link has expired",
+    "PASSWORD_CHANGE_VERIFIED": "Your password has been successfully changed",
+    "INVALID_PASSWORD_VERIFICATION": "Invalid password verification code",
+    "PASSWORD_CHANGE_SUCCESS": "Password changed successfully",
+    "NO_IMAGE_PROVIDED": "No image file was provided for upload.",
+    "IMAGE_UPLOAD_FAILED": "Image upload failed.",
+    "SERVER_ERROR": "An internal server error occurred. Please try again later.",
+    "NO_ACADEMIC_FIELDS_FOUND": "No academic fields found",
+    "ACADEMIC_LIST_FETCHED": "Academic fields list fetched successfully",
+    "NO_UNFINISHED_MANUSCRIPTS": "No unfinished manuscripts found",
+    "UNFINISHED_MANUSCRIPTS_FETCHED": "Unfinished manuscripts fetched successfully",
+    "NO_DATA_FOUND": "No data found",
+    "NO_MANUSCRIPTS_FOUND": "No manuscripts found",
+    "invalid_id_format": "Invalid ID format provided",
+    "errors": {
+        "server_error": "An internal server error occurred. Please try again later.",
+        "something_went_wrong": "Something went wrong. Please try again."
+    },
+    "ACADEMIC_FIELD": {
+        "CREATED": "Academic field created successfully",
+        "UPDATED": "Academic field updated successfully",
+        "DELETED": "Academic field deleted successfully",
+        "FETCHED": "Academic field fetched successfully",
+        "LIST_FETCH_ERROR": "Failed to fetch academic fields",
+        "FETCH_ERROR": "Failed to fetch academic field",
+        "LIST_FETCHED": "Academic fields fetched successfully",
+        "NOT_FOUND": "Academic field not found",
+        "EXISTS": "Academic field with this name already exists",
+        "CREATE_ERROR": "Failed to create academic field",
+        "UPDATE_ERROR": "Failed to update academic field",
+        "DELETE_ERROR": "Failed to delete academic field",
+        "NO_RECORDS": "No academic fields found",
+        "REQUIRED": "Academic field is required",
+        "INVALID": "Invalid academic field selection"
+    },
+    "USER": {
+        "LIST": {
+            "FETCHED": "Users list fetched successfully",
+            "EMPTY": "No users found",
+            "ERROR": "Failed to fetch users list"
+        },
+        "SEARCH": {
+            "SUCCESS": "Users found successfully",
+            "NO_RESULTS": "No users found matching the search criteria",
+            "ERROR": "Failed to search users"
+        },
+        "STATUS": {
+            "UPDATED": "User status updated successfully",
+            "UPDATE_ERROR": "Failed to update user status",
+            "INVALID": "Invalid status value"
+        },
+        "DOCUMENTS": {
+            "FETCHED": "User documents fetched successfully",
+            "NOT_FOUND": "No documents found for this user",
+            "FETCH_ERROR": "Failed to fetch user documents"
+        },
+        "DETAILS": {
+            "FETCHED": "User details fetched successfully",
+            "NOT_FOUND": "User not found",
+            "FETCH_ERROR": "Failed to fetch user details"
+        },
+        "FREE_ACCESS": {
+            "FETCHED": "Free access users fetched successfully",
+            "NO_RESULTS": "No free access users found",
+            "FETCH_ERROR": "Failed to fetch free access users"
+        },
+        "VALIDATION": {
+            "INVALID_ROLE": "Invalid user role",
+            "INVALID_STATUS": "Invalid status value",
+            "INVALID_PAGE": "Invalid page number",
+            "INVALID_LIMIT": "Invalid limit value",
+            "INVALID_SORT": "Invalid sort field",
+            "INVALID_ORDER": "Invalid sort order",
+            "INVALID_YEAR": "Invalid year value"
+        }
+    },
+    "MANUSCRIPT": {
+        "SEARCH": {
+            "SUCCESS": "Manuscripts found successfully",
+            "NO_RESULTS": "No manuscripts found for the given year",
+            "ERROR": "Failed to search manuscripts",
+            "INVALID_YEAR": "Invalid year format"
+        },
+        "LIST": {
+            "FETCHED": "Manuscripts fetched successfully",
+            "EMPTY": "No manuscripts found",
+            "ERROR": "Failed to fetch manuscripts",
+            "NO_DATA_FOR_DATE": "No manuscripts found for the specified date range",
+            "NO_MATCHING_DATA": "No manuscripts found matching the search criteria"
+        },
+        "DETAILS": {
+            "FETCHED": "Manuscript details fetched successfully",
+            "NOT_FOUND": "Manuscript not found",
+            "FETCH_ERROR": "Failed to fetch manuscript details"
+        },
+        "DELETE": {
+            "SUCCESS": "Manuscript deleted successfully",
+            "NOT_FOUND": "Manuscript not found",
+            "ERROR": "Failed to delete manuscript"
+        },
+        "ACADEMIC_FIELD": {
+            "UPDATED": "Academic field updated successfully",
+            "UPDATE_ERROR": "Failed to update academic field",
+            "FETCHED": "Academic field fetched successfully",
+            "FETCH_ERROR": "Failed to fetch academic field"
+        },
+        "FILTER": {
+            "INVALID_QUERY": "Invalid filter query",
+            "INVALID_ACADEMIC_FIELD": "Invalid academic field",
+            "INVALID_TEXT_TYPE": "Invalid text type",
+            "INVALID_QUALIFICATION": "Invalid qualification"
+        }
+    },
+    "DASHBOARD": {
+        "STATS": {
+            "SUCCESS": "Dashboard statistics fetched successfully",
+            "ERROR": "Failed to fetch dashboard statistics"
+        }
+    },
+    "MATCH_NOT_FOUND": "Match not found",
+    "PARTICIPANT_NOT_IN_MATCH": "Participant is not involved in this match",
+    "TEAM_NOT_FOUND": "Team not found",
+    "EMAIL_ALREADY_REGISTERED_WITH_PASSWORD": "This email is already registered with password login. Please use password login instead of social login.",
+    "EMAIL_ALREADY_REGISTERED_WITH_DIFFERENT_SOCIAL_ACCOUNT": "This email is already registered with a different social account.",
+    "USERNAME_ALREADY_EXISTS": "This username is already taken."
+}

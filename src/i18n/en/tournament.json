@@ -1,0 +1,6 @@
+{
+    "invalid_tournament_id_format": "Invalid tournament ID format provided.",
+    "tournament_not_found": "Tournament with ID {tournamentId} not found.",
+    "ranking_empty": "No ranking data available for this tournament.",
+    "ranking_fetched": "Tournament ranking retrieved successfully."
+}

@@ -1,0 +1,75 @@
+{
+    "create": {
+        "success": "Team erfolgreich erstellt"
+    },
+    "update": {
+        "success": "Team erfolgreich aktualisiert"
+    },
+    "image": {
+        "update": {
+            "success": "Teambild erfolgreich aktualisiert"
+        },
+        "delete": {
+            "success": "Teambild erfolgreich gelöscht"
+        }
+    },
+    "delete": {
+        "success": "Team erfolgreich gelöscht"
+    },
+    "requests": {
+        "send": {
+            "success": "Teamanfragen erfolgreich gesendet"
+        },
+        "accept": {
+            "success": "Teamanfrage erfolgreich akzeptiert"
+        },
+        "reject": {
+            "success": "Teamanfrage erfolgreich abgelehnt"
+        },
+        "edit": {
+            "success": "Teamanfragen erfolgreich bearbeitet"
+        }
+    },
+    "tournaments": {
+        "get": {
+            "success": "Turniere erfolgreich abgerufen"
+        },
+        "interested": {
+            "success": "Turniere erfolgreich zur Interessentenliste hinzugefügt"
+        }
+    },
+    "notification": {
+        "update": {
+            "success": "Team-Benachrichtigungen erfolgreich aktualisiert"
+        }
+    },
+    "users": {
+        "get": {
+            "success": "Benutzer erfolgreich abgerufen"
+        }
+    },
+    "get": {
+        "success": "Teams erfolgreich abgerufen"
+    },
+    "details": {
+        "get": {
+            "success": "Teamdetails erfolgreich abgerufen"
+        }
+    },
+    "team_not_found": "Team nicht gefunden",
+    "lookingForMembers": {
+        "update": {
+            "success": "Status für Mitgliedersuche erfolgreich aktualisiert"
+        }
+    },
+    "interested_tournaments": {
+        "get": {
+            "success": "Interessierte Turniere erfolgreich abgerufen"
+        }
+    },
+    "withdraw_interest": {
+        "success": "Teaminteresse erfolgreich zurückgezogen",
+        "not_allowed_status": "Interesse kann nicht zurückgezogen werden: Turnier ist nicht im geplanten Status",
+        "not_interested": "Team hat kein Interesse an diesem Turnier geäußert"
+    }
+}

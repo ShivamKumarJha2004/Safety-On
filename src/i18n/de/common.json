@@ -1,0 +1,198 @@
+{
+    "REGISTERED_SUCCESS": "Registriert erfolgreich",
+    "REGISTER_SUCCESS": "Registrierung erfolgreich abgeschlossen",
+    "LOGIN_SUCCESS": "Anmeldung erfolgreich",
+    "MISSING_REQUIRED_FIELDS_FOR_REGISTRATION": "E-Mail, Name und loginType sind für die Registrierung neuer Benutzer erforderlich",
+    "LOG_OUT_SUCCESS": "Abmeldung erfolgreich",
+    "USER_EXISTS": "Sie sind bereits registriert, bitte anmelden",
+    "EMAIL_NOT_FOUND": "E-Mail nicht gefunden",
+    "USER_NOT_FOUND": "Benutzer nicht gefunden",
+    "USER_NOT_VERIFIED": "Benutzer nicht verifiziert",
+    "EMAIL_NOT_VERIFIED": "E-Mail-Adresse wurde nicht verifiziert. Bitte überprüfen Sie Ihre E-Mail für Verifizierungsanweisungen.",
+    "PASS_NOT_MATCH": "Ungültiges Passwort",
+    "WRONG_OTP": "Sie haben eine falsche OTP eingegeben",
+    "INVALID_OTP": "Ungültiger OTP-Code. Bitte überprüfen und erneut versuchen.",
+    "VERIFIED_SUCCESS": "Ihr Konto wurde erfolgreich verifiziert",
+    "OTP_VERIFIED": "OTP erfolgreich verifiziert",
+    "USER_ALREADY_VERIFIED": "Benutzer bereits verifiziert",
+    "CODE_SENT": "Ein temporäres Passwort wurde an Ihre E-Mail gesendet",
+    "OTP_SENT": "OTP erfolgreich an Ihre E-Mail gesendet",
+    "OTP_EXPIRED": "OTP ist abgelaufen. Bitte fordern Sie eine neue an.",
+    "MAX_OTP_ATTEMPTS": "Maximale OTP-Versuche erreicht. Bitte versuchen Sie es später erneut.",
+    "VERIFICATION_LINK_SENT": "Der Verifizierungslink wurde erfolgreich gesendet",
+    "PASS_CHANGED": "Passwort erfolgreich geändert",
+    "UNAUTHORIZED": "Unbefugt",
+    "ACCESS_DENIED": "Zugriff verweigert",
+    "FORBIDDEN": "Zugriff verboten. Sie haben keine Berechtigung, diese Aktion durchzuführen.",
+    "INVALID_CREDENTIALS": "Ungültige E-Mail oder Passwort. Bitte überprüfen Sie Ihre Anmeldedaten und versuchen Sie es erneut.",
+    "WRONG_OLD_PASSWORD": "Falsches Passwort! Bitte stellen Sie sicher, dass Sie das alte Passwort eingegeben haben.",
+    "CHANGE_PASSWORD_SUCCESSFUL": "Passwort erfolgreich geändert",
+    "TEMPORARY_PASSWORD_OTP_NOT_VERIFIED": "Temporäre Passwort-OTP nicht verifiziert",
+    "PASS_CHANGE_ER": "Sie haben das Passwort bereits geändert, wenn Sie das Passwort vergessen haben, verwenden Sie bitte die OTP, um das Passwort zurückzusetzen",
+    "INVALIDTOKEN": "Ungültiges Token",
+    "EMAIL_LOGIN": "Nur E-Mail-Anmeldung erlaubt",
+    "SOMETHING_WENT_WRONG": "Etwas ist schief gelaufen",
+    "DATA_F_SUCC": "Daten erfolgreich abgerufen",
+    "DATA_DELETED_SUCCESS": "Daten erfolgreich gelöscht",
+    "REQUEST_WAS_SUCCESSFUL": "Anfrage war erfolgreich",
+    "ADDED_SUCCESSFULLY": "Erfolgreich hinzugefügt",
+    "DATA_UPDATED": "Daten erfolgreich aktualisiert",
+    "IMAGE_REQUIRED": "Bild ist erforderlich",
+    "FILE_IS_REQUIRED": "Datei ist erforderlich",
+    "NAME_OR_IMAGE_REQUIRED": "Name oder Bild ist erforderlich",
+    "SOMETHING_WRONG": "Etwas ist schief gelaufen",
+    "PROFILE_UPDATE": "Profil erfolgreich aktualisiert.",
+    "VERIFICATION_LINK_EXPIRED": "Verifizierungslink abgelaufen",
+    "SUBSCRIPTION_PURCHASED": "Abonnement erfolgreich gekauft",
+    "PLAN_NOT_FOUND": "Plan nicht gefunden",
+    "PASSWORD_RESET_SUCCESS": "Passwort erfolgreich zurückgesetzt",
+    "PASSWORDS_DO_NOT_MATCH": "Passwörter stimmen nicht überein",
+    "OTP_INVALID": "Ungültige OTP",
+    "INTERNAL_SERVER_ERROR": "Interner Serverfehler aufgetreten",
+    "INVALID_VERFICATION": "Ungültige Verifizierung",
+    "DOCUMENT_UPLOADED": "Dokument erfolgreich hochgeladen",
+    "BILLING_ADDRESS_UPDATED": "Rechnungsadresse erfolgreich aktualisiert",
+    "STRIPE_CUSTOMER_NOT_FOUND": "Stripe-Kunde nicht gefunden",
+    "INVALID_BILLING_ADDRESS": "Ungültige Rechnungsadressdaten",
+    "ADDRESS_LINE1_REQUIRED": "Adresszeile 1 ist erforderlich",
+    "CITY_REQUIRED": "Stadt ist erforderlich",
+    "STATE_REQUIRED": "Bundesland ist erforderlich",
+    "POSTAL_CODE_REQUIRED": "Postleitzahl ist erforderlich",
+    "COUNTRY_REQUIRED": "Land ist erforderlich",
+    "COUNTRY_CODE_INVALID": "Land muss ein gültiger 2-Buchstaben-Code sein",
+    "INVOICE_LIST_SUCCESS": "Rechnungsliste erfolgreich abgerufen",
+    "NO_INVOICES_FOUND": "Keine Rechnungen für diesen Kunden gefunden",
+    "EMAIL_CHANGE_VERIFICATION_SENT": "Verifizierungs-E-Mail an Ihre aktuelle E-Mail-Adresse gesendet",
+    "EMAIL_ALREADY_EXISTS": "Diese E-Mail ist bereits registriert.",
+    "INVALID_PASSWORD": "Ungültiges Passwort",
+    "EMAIL_CHANGE_VERIFIED": "E-Mail-Adresse erfolgreich geändert",
+    "EMAIL_CHANGE_LINK_EXPIRED": "E-Mail-Änderungs-Verifizierungslink ist abgelaufen",
+    "INVALID_CURRENT_PASSWORD": "Das aktuelle Passwort ist falsch",
+    "PASSWORD_CHANGE_VERIFICATION_SENT": "Eine Verifizierungs-E-Mail wurde gesendet, um Ihre Passwort-Änderung zu bestätigen",
+    "PASSWORD_CHANGE_LINK_EXPIRED": "Der Passwort-Änderungs-Verifizierungslink ist abgelaufen",
+    "PASSWORD_CHANGE_VERIFIED": "Ihr Passwort wurde erfolgreich geändert",
+    "INVALID_PASSWORD_VERIFICATION": "Ungültiger Passwort-Verifizierungscode",
+    "PASSWORD_CHANGE_SUCCESS": "Passwort erfolgreich geändert",
+    "NO_IMAGE_PROVIDED": "Keine Bilddatei zum Hochladen bereitgestellt.",
+    "IMAGE_UPLOAD_FAILED": "Bild-Upload fehlgeschlagen.",
+    "SERVER_ERROR": "Ein interner Serverfehler ist aufgetreten. Bitte versuchen Sie es später erneut.",
+    "NO_ACADEMIC_FIELDS_FOUND": "Keine akademischen Bereiche gefunden",
+    "ACADEMIC_LIST_FETCHED": "Liste der akademischen Bereiche erfolgreich abgerufen",
+    "NO_UNFINISHED_MANUSCRIPTS": "Keine unvollendeten Manuskripte gefunden",
+    "UNFINISHED_MANUSCRIPTS_FETCHED": "Unvollendete Manuskripte erfolgreich abgerufen",
+    "NO_DATA_FOUND": "Keine Daten gefunden",
+    "NO_MANUSCRIPTS_FOUND": "Keine Manuskripte gefunden",
+    "invalid_id_format": "Ungültiges ID-Format bereitgestellt",
+    "errors": {
+        "server_error": "Ein interner Serverfehler ist aufgetreten. Bitte versuchen Sie es später erneut.",
+        "something_went_wrong": "Etwas ist schief gelaufen. Bitte versuchen Sie es erneut."
+    },
+    "ACADEMIC_FIELD": {
+        "CREATED": "Akademisches Feld erfolgreich erstellt",
+        "UPDATED": "Akademisches Feld erfolgreich aktualisiert",
+        "DELETED": "Akademisches Feld erfolgreich gelöscht",
+        "FETCHED": "Akademisches Feld erfolgreich abgerufen",
+        "LIST_FETCH_ERROR": "Fehler beim Abrufen der akademischen Felder",
+        "FETCH_ERROR": "Fehler beim Abrufen des akademischen Feldes",
+        "LIST_FETCHED": "Akademische Felder erfolgreich abgerufen",
+        "NOT_FOUND": "Akademisches Feld nicht gefunden",
+        "EXISTS": "Akademisches Feld mit diesem Namen existiert bereits",
+        "CREATE_ERROR": "Fehler beim Erstellen des akademischen Feldes",
+        "UPDATE_ERROR": "Fehler beim Aktualisieren des akademischen Feldes",
+        "DELETE_ERROR": "Fehler beim Löschen des akademischen Feldes",
+        "NO_RECORDS": "Keine akademischen Felder gefunden",
+        "REQUIRED": "Akademisches Feld ist erforderlich",
+        "INVALID": "Ungültige Auswahl des akademischen Feldes"
+    },
+    "USER": {
+        "LIST": {
+            "FETCHED": "Benutzerliste erfolgreich abgerufen",
+            "EMPTY": "Keine Benutzer gefunden",
+            "ERROR": "Fehler beim Abrufen der Benutzerliste"
+        },
+        "SEARCH": {
+            "SUCCESS": "Benutzer erfolgreich gefunden",
+            "NO_RESULTS": "Keine Benutzer gefunden, die den Suchkriterien entsprechen",
+            "ERROR": "Fehler bei der Benutzersuche"
+        },
+        "STATUS": {
+            "UPDATED": "Benutzerstatus erfolgreich aktualisiert",
+            "UPDATE_ERROR": "Fehler beim Aktualisieren des Benutzerstatus",
+            "INVALID": "Ungültiger Statuswert"
+        },
+        "DOCUMENTS": {
+            "FETCHED": "Benutzerdokumente erfolgreich abgerufen",
+            "NOT_FOUND": "Keine Dokumente für diesen Benutzer gefunden",
+            "FETCH_ERROR": "Fehler beim Abrufen der Benutzerdokumente"
+        },
+        "DETAILS": {
+            "FETCHED": "Benutzerdetails erfolgreich abgerufen",
+            "NOT_FOUND": "Benutzer nicht gefunden",
+            "FETCH_ERROR": "Fehler beim Abrufen der Benutzerdetails"
+        },
+        "FREE_ACCESS": {
+            "FETCHED": "Kostenlose Zugangsbenutzer erfolgreich abgerufen",
+            "NO_RESULTS": "Keine kostenlosen Zugangsbenutzer gefunden",
+            "FETCH_ERROR": "Fehler beim Abrufen der kostenlosen Zugangsbenutzer"
+        },
+        "VALIDATION": {
+            "INVALID_ROLE": "Ungültige Benutzerrolle",
+            "INVALID_STATUS": "Ungültiger Statuswert",
+            "INVALID_PAGE": "Ungültige Seitennummer",
+            "INVALID_LIMIT": "Ungültiger Grenzwert",
+            "INVALID_SORT": "Ungültiges Sortierfeld",
+            "INVALID_ORDER": "Ungültige Sortierreihenfolge",
+            "INVALID_YEAR": "Ungültiger Jahreswert"
+        }
+    },
+    "MANUSCRIPT": {
+        "SEARCH": {
+            "SUCCESS": "Manuskripte erfolgreich gefunden",
+            "NO_RESULTS": "Keine Manuskripte für das angegebene Jahr gefunden",
+            "ERROR": "Fehler bei der Manuskriptsuche",
+            "INVALID_YEAR": "Ungültiges Jahresformat"
+        },
+        "LIST": {
+            "FETCHED": "Manuskripte erfolgreich abgerufen",
+            "EMPTY": "Keine Manuskripte gefunden",
+            "ERROR": "Fehler beim Abrufen der Manuskripte",
+            "NO_DATA_FOR_DATE": "Keine Manuskripte für den angegebenen Datumsbereich gefunden",
+            "NO_MATCHING_DATA": "Keine Manuskripte gefunden, die den Suchkriterien entsprechen"
+        },
+        "DETAILS": {
+            "FETCHED": "Manuskriptdetails erfolgreich abgerufen",
+            "NOT_FOUND": "Manuskript nicht gefunden",
+            "FETCH_ERROR": "Fehler beim Abrufen der Manuskriptdetails"
+        },
+        "DELETE": {
+            "SUCCESS": "Manuskript erfolgreich gelöscht",
+            "NOT_FOUND": "Manuskript nicht gefunden",
+            "ERROR": "Fehler beim Löschen des Manuskripts"
+        },
+        "ACADEMIC_FIELD": {
+            "UPDATED": "Akademisches Feld erfolgreich aktualisiert",
+            "UPDATE_ERROR": "Fehler beim Aktualisieren des akademischen Feldes",
+            "FETCHED": "Akademisches Feld erfolgreich abgerufen",
+            "FETCH_ERROR": "Fehler beim Abrufen des akademischen Feldes"
+        },
+        "FILTER": {
+            "INVALID_QUERY": "Ungültige Filterabfrage",
+            "INVALID_ACADEMIC_FIELD": "Ungültiges akademisches Feld",
+            "INVALID_TEXT_TYPE": "Ungültiger Texttyp",
+            "INVALID_QUALIFICATION": "Ungültige Qualifikation"
+        }
+    },
+    "DASHBOARD": {
+        "STATS": {
+            "SUCCESS": "Dashboard-Statistiken erfolgreich abgerufen",
+            "ERROR": "Fehler beim Abrufen der Dashboard-Statistiken"
+        }
+    },
+    "MATCH_NOT_FOUND": "Spiel nicht gefunden",
+    "PARTICIPANT_NOT_IN_MATCH": "Teilnehmer ist nicht an diesem Spiel beteiligt",
+    "TEAM_NOT_FOUND": "Team nicht gefunden",
+    "EMAIL_ALREADY_REGISTERED_WITH_PASSWORD": "Diese E-Mail ist bereits mit Passwort-Login registriert. Bitte verwenden Sie Passwort-Login anstelle von Social Login.",
+    "EMAIL_ALREADY_REGISTERED_WITH_DIFFERENT_SOCIAL_ACCOUNT": "Diese E-Mail ist bereits mit einem anderen Social-Media-Konto registriert.",
+    "EMAIL_ALREADY_EXISTS": "Diese E-Mail ist bereits registriert.",
+    "USERNAME_ALREADY_EXISTS": "Dieser Benutzername ist bereits vergeben."
+}

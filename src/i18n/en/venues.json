@@ -1,0 +1,50 @@
+{
+    "create": {
+        "success": "Venue created successfully"
+    },
+    "update": {
+        "success": "Venue updated successfully"
+    },
+    "delete": {
+        "success": "Venue deleted successfully"
+    },
+    "get": {
+        "success": "Venues retrieved successfully",
+        "details": {
+            "success": "Venue details retrieved successfully"
+        }
+    },
+    "image": {
+        "upload": {
+            "success": "Venue image uploaded successfully"
+        },
+        "delete": {
+            "success": "Venue image deleted successfully"
+        }
+    },
+    "availability": {
+        "check": {
+            "success": "Venue availability checked successfully"
+        }
+    },
+    "search": {
+        "success": "Venues found successfully",
+        "no_results": "No venues found matching the search criteria"
+    },
+    "validation": {
+        "invalid_location": "Invalid location",
+        "invalid_operating_hours": "Invalid operating hours",
+        "invalid_pricing_tiers": "Invalid pricing tiers",
+        "venue_not_found": "Venue not found",
+        "unauthorized": "You are not authorized to perform this action",
+        "invalid_coordinates": "Invalid coordinate format. Please provide valid latitude and longitude.",
+        "coordinates_required": "Coordinates are required. Please provide latitude and longitude.",
+        "invalid_latitude": "Invalid latitude. Must be between -90 and 90 degrees.",
+        "invalid_longitude": "Invalid longitude. Must be between -180 and 180 degrees.",
+        "venue_too_close": "A venue already exists within 100 meters of this location. Please choose a different location.",
+        "location_not_valid": "The provided location is not valid. Please check the address details and try again.",
+        "venue_address_geocoding_failed": "Failed to geocode venue address",
+        "min_boards": "At least 1 dart board is required",
+        "invalid_url": "Website must be a valid URL"
+    }
+}

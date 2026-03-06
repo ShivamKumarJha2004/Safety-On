@@ -1,0 +1,50 @@
+{
+    "create": {
+        "success": "Veranstaltungsort erfolgreich erstellt"
+    },
+    "update": {
+        "success": "Veranstaltungsort erfolgreich aktualisiert"
+    },
+    "delete": {
+        "success": "Veranstaltungsort erfolgreich gelöscht"
+    },
+    "get": {
+        "success": "Veranstaltungsorte erfolgreich abgerufen",
+        "details": {
+            "success": "Veranstaltungsortdetails erfolgreich abgerufen"
+        }
+    },
+    "image": {
+        "upload": {
+            "success": "Veranstaltungsortbild erfolgreich hochgeladen"
+        },
+        "delete": {
+            "success": "Veranstaltungsortbild erfolgreich gelöscht"
+        }
+    },
+    "availability": {
+        "check": {
+            "success": "Verfügbarkeit des Veranstaltungsorts erfolgreich überprüft"
+        }
+    },
+    "search": {
+        "success": "Veranstaltungsorte erfolgreich gefunden",
+        "no_results": "Keine Veranstaltungsorte gefunden, die den Suchkriterien entsprechen"
+    },
+    "validation": {
+        "invalid_location": "Ungültiger Standort",
+        "invalid_operating_hours": "Ungültige Öffnungszeiten",
+        "invalid_pricing_tiers": "Ungültige Preiskategorien",
+        "venue_not_found": "Veranstaltungsort nicht gefunden",
+        "unauthorized": "Sie sind nicht berechtigt, diese Aktion durchzuführen",
+        "invalid_coordinates": "Ungültiges Koordinatenformat. Bitte geben Sie gültige Breiten- und Längengrade an.",
+        "coordinates_required": "Koordinaten sind erforderlich. Bitte geben Sie Breiten- und Längengrad an.",
+        "invalid_latitude": "Ungültiger Breitengrad. Muss zwischen -90 und 90 Grad liegen.",
+        "invalid_longitude": "Ungültiger Längengrad. Muss zwischen -180 und 180 Grad liegen.",
+        "venue_too_close": "Ein Veranstaltungsort existiert bereits innerhalb von {{distance}} von diesem Standort. Bitte wählen Sie einen anderen Standort.",
+        "location_not_valid": "Der angegebene Standort ist nicht gültig. Bitte überprüfen Sie die Adressdetails und versuchen Sie es erneut.",
+        "venue_address_geocoding_failed": "Geocodierung der Veranstaltungsortadresse fehlgeschlagen",
+        "min_boards": "Mindestens 1 Dartscheibe ist erforderlich",
+        "invalid_url": "Website muss eine gültige URL sein"
+    }
+}

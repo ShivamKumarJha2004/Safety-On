@@ -1,0 +1,130 @@
+{
+    "create": {
+        "success": "Turnier erfolgreich erstellt"
+    },
+    "get": {
+        "success": "Turniere erfolgreich abgerufen",
+        "all": {
+            "success": "Alle Turniere erfolgreich abgerufen"
+        },
+        "details": {
+            "success": "Turnierdetails erfolgreich abgerufen"
+        }
+    },
+    "list": {
+        "success": "Turniere erfolgreich aufgelistet"
+    },
+    "round": {
+        "create": {
+            "success": "Turnierrunde erfolgreich erstellt",
+            "error": "Fehler beim Erstellen der Turnierrunde"
+        },
+        "simulate": {
+            "error": "Fehler beim Simulieren der Turnierrunde"
+        }
+    },
+    "rounds": {
+        "validation": {
+            "preliminary_not_supported": "Vorrunden werden für diesen Turniertyp nicht unterstützt.",
+            "duplicate_preliminary": "Nur eine Vorrunde ist pro Turnier erlaubt.",
+            "preliminary_required": "Eine Vorrunde ist für diese Turnierkonfiguration erforderlich.",
+            "duplicate_main": "Nur eine Hauptrunde ist pro Turnier erlaubt."
+        }
+    },
+    "validation": {
+        "tournament_not_found": "Turnier nicht gefunden",
+        "unauthorized": "Sie sind nicht berechtigt, diese Aktion durchzuführen",
+        "missing_shared_config_round_group": "Gemeinsame Konfigurationsdetails (gameMode, startOption, endOption, restPointHandling) sind erforderlich, wenn die Regeln für alle Runden gleich sind.",
+        "round_rule_variation_warning": "Bitte geben Sie an, wie sich die Runden unterscheiden, wenn die Regeln variieren.",
+        "round_settings_mismatch": "Die Anzahl der bereitgestellten Rundeneinstellungen stimmt nicht mit der erwarteten Anzahl von Runden ({rounds}) überein.",
+        "duplicate_round_numbers": "Doppelte Rundennummern in individuellen Rundeneinstellungen gefunden.",
+        "team_interest_not_allowed": "Team-Interesse ist nur für DOPPEL-Turniere erlaubt.",
+        "round_not_found": "Runde nicht gefunden.",
+        "settings_not_found": "Turniereinstellungen nicht gefunden.",
+        "owner_mismatch": "Sie sind nicht der Besitzer dieses Turniers.",
+        "invalid_host_user_ids": "Ungültige Host-Benutzer-IDs bereitgestellt.",
+        "qualifying_teams_exceed_total": "Die Anzahl der qualifizierten Teams kann die Gesamtzahl der Teilnehmer nicht überschreiten.",
+        "qualifying_teams_required": "Die Anzahl der qualifizierten Teams ist erforderlich, wenn Qualifikationsrunden aktiviert sind und muss zwischen 2 und der Gesamtzahl der Teilnehmer liegen.",
+        "invalid_participants_for_group_stage": "Ungültige Anzahl von Teilnehmern für Gruppenphasen-Turnier. Teilnehmer müssen gleichmäßig durch Gruppengröße teilbar sein, oder der Rest muss mindestens 2 betragen.",
+        "invalid_participants_for_ko": "Ungültige Anzahl von Teilnehmern für K.O.-Turnier. Muss eine Zweierpotenz sein (2, 4, 8, 16, 32, usw.).",
+        "minimum_participants_for_ko_level": "K.O.-Level {koLevel} erfordert mindestens {minimumRequired} Teilnehmer, aber nur {participants} bereitgestellt.",
+        "no_preliminary_round": "Keine Vorrunde für dieses Turnier gefunden.",
+        "no_main_round": "Keine Hauptrunde für dieses Turnier gefunden.",
+        "minimum_2_participants": "Mindestens 2 Teilnehmer sind für diesen Turniertyp erforderlich.",
+        "scratch_group_main_only": "Scratch-Gruppen-Runden sind nur für HAUPT-Runden erlaubt, nicht für VOR-Runden.",
+        "user_class_not_allowed": "Benutzer mit Klasse '{userClass}' ist nicht erlaubt. Turnier erlaubt Klassen von {allowedFrom} bis {allowedTo}.",
+        "league_restriction_failed": "Teilnehmer erfüllen nicht die Liga-Beschränkungen des Turniers.",
+        "insufficient_participants_same_class": "Alle Teilnehmer müssen die gleiche Klasse haben."
+    },
+    "success": {
+        "hosts_updated": "Turnier-Hosts erfolgreich aktualisiert."
+    },
+    "repeat_success": "Turnier erfolgreich wiederholt.",
+    "interest": {
+        "teams_success": "Interesse für Teams erfolgreich bekundet.",
+        "users_success": "Interesse für Benutzer erfolgreich bekundet.",
+        "batch": {
+            "teams_partial_success": "Team-Interessen mit einigen Fehlern verarbeitet.",
+            "users_partial_success": "Benutzerinteressen mit einigen Fehlern verarbeitet.",
+            "list_success": "Interessierte Benutzer und Teams erfolgreich abgerufen."
+        }
+    },
+    "participants": {
+        "set_success": "Teilnehmer erfolgreich festgelegt.",
+        "set_partial_success": "Teilnehmer mit einigen Fehlern verarbeitet.",
+        "already_set": "Teilnehmer für dieses Turnier wurden bereits festgelegt.",
+        "none_provided": "Keine Teilnehmer angegeben.",
+        "validation_failed_all": "Validierung für alle angegebenen Teilnehmer fehlgeschlagen.",
+        "set_failed_all_processed": "Alle verarbeiteten Teilnehmer konnten nicht festgelegt werden.",
+        "set_success_no_action": "Teilnehmer erfolgreich festgelegt (keine Aktion erforderlich).",
+        "minimum_participants_required": "Kann nicht nur 1 Teilnehmer festlegen. Mindestens 2 Teilnehmer sind für ein Turnier erforderlich.",
+        "exceeds_maximum_limit": "Kann nicht {current} Teilnehmer festlegen. Maximal erlaubt sind {maximum} Teilnehmer für dieses Turnier.",
+        "participant_not_found_in_tournament": "Teilnehmer nicht im Turnier erfasst.",
+        "list": {
+            "success": "Teilnehmer erfolgreich abgerufen."
+        }
+    },
+    "performance_stats": {
+        "fetched": "Leistungsstatistiken erfolgreich abgerufen."
+    },
+    "engagement": {
+        "interest_success": "Interesse erfolgreich markiert.",
+        "interest_failed": "Interesse konnte nicht markiert werden.",
+        "already_interested": "Bereits als interessiert markiert.",
+        "already_participating": "Nimmt bereits teil.",
+        "invalid_participant_type": "Ungültiger Teilnehmertyp angegeben."
+    },
+    "pin": {
+        "success": "Turnier erfolgreich angeheftet.",
+        "already_pinned": "Turnier ist bereits angeheftet.",
+        "not_pinned": "Turnier nicht vom Benutzer angeheftet."
+    },
+    "unpin": {
+        "success": "Turnier erfolgreich losgelöst."
+    },
+    "match": {
+        "validation": {
+            "match_already_completed": "Spiel bereits abgeschlossen.",
+            "admin_host_only_allowed_for_turn": "Sie sind nicht berechtigt, diese Aktion durchzuführen.",
+            "double_in_start_required": "Double-In Start-Option erfordert das Treffen eines Doppels, um mit dem Punkten zu beginnen."
+        }
+    },
+    "news": {
+        "fetch": {
+            "success": "Turnier-Nachrichten erfolgreich abgerufen."
+        }
+    },
+    "not": {
+        "found": "Turnier nicht gefunden"
+    },
+      "no": {
+    "participants": "Keine Teilnehmer für das Turnier gefunden"
+  },
+  "duration": {
+    "hours": "Stunden",
+    "hour": "Stunde",
+    "minutes": "Minuten",
+    "minute": "Minute",
+    "summary": "Das Turnier umfasst {totalMatches} Spiele. Die geschätzte Dauer des Turniers beträgt {duration}."
+  }
+}

@@ -1,0 +1,17 @@
+{
+    "validation": {
+        "invalid_match_id_format": "Ungültiges Spiel-ID-Format bereitgestellt.",
+        "match_not_found": "Spiel nicht gefunden.",
+        "match_already_completed": "Spiel bereits abgeschlossen.",
+        "winner_must_be_participant": "Gewinner muss einer der Spielteilnehmer sein.",
+        "participants_must_match": "Bereitgestellte Teilnehmer müssen mit den Spielteilnehmern übereinstimmen.",
+        "missing_game_rules": "Spiel fehlt die Spielregeln-Konfiguration.",
+        "scores_cannot_be_negative": "Punkte können nicht negativ sein.",
+        "scores_exceed_maximum": "Punkte können nicht das zum Gewinnen erforderliche Maximum überschreiten ({maxScore} {scoreType}).",
+        "both_players_cannot_win": "Beide Spieler können nicht gleichzeitig Gewinnpunkte in {scoreType} haben."
+    },
+    "success": {
+        "turn_recorded": "Zug erfolgreich aufgezeichnet und Spiel aktualisiert.",
+        "scratch_points_updated": "Scratch-Punkte erfolgreich aktualisiert."
+    }
+}

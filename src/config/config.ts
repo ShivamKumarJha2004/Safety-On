@@ -1,0 +1,26 @@
+const getEnv = (key: string, defaultValue: string) => process.env[key] ?? defaultValue;
+
+export default () => ({
+  PORT: getEnv('PORT', '3000'),
+  MONGO_URI: getEnv('MONGO_URI', 'a'),
+  JWT_SECRET: getEnv('JWT_SECRET', 'aaa'),
+  JWT_REFRESH_SECRET: getEnv('JWT_REFRESH_SECRET', 'aaa'),
+  JWT_EXPIRE_SECONDS: getEnv('JWT_EXPIRE_SECONDS', '90d'),
+  SES_REGION: getEnv('AWS_SES_REGION', 'eu-central-1'),
+  SES_ACCESS_KEY_ID: getEnv('AWS_SES_ACCESS_KEY_ID', 'a'),
+  SES_SECRET_ACCESS_KEY: getEnv('AWS_SES_SECRET_ACCESS_KEY', 'a'),
+  SES_FROM_EMAIL: getEnv('AWS_SES_FROM_EMAIL', 'a'),
+  API_KEY: getEnv('API_KEY', ''),
+  HEADER_LANGUAGE: 'en/common.json',
+  AWS_ACCESS_KEY_ID: getEnv('AWS_ACCESS_KEY_ID', 'a'),
+  AWS_SECRET_ACCESS_KEY: getEnv('AWS_SECRET_ACCESS_KEY', 'a'),
+  AWS_REGION: getEnv('AWS_REGION', 'a'),
+  S3_BUCKET_NAME: getEnv('S3_BUCKET_NAME', 'a'),
+  S3_BUCKET_URL: getEnv('S3_BUCKET_URL', 'a'),
+  MAXFILESIZE: getEnv('MAXFILESIZE', '1000000'),
+  API_URL: getEnv('API_URL', 'localhost:6000'),
+  ENCRYPTION_KEY: getEnv('ENCRYPTION_KEY', ''),
+  ENCRYPTION_TYPE: getEnv('ENCRYPTION_TYPE', ''),
+  STRIPE_SECRET_KEY: getEnv('STRIPE_SECRET_KEY', ''),
+  STRIPE_WEBHOOK_SECRET: getEnv('STRIPE_WEBHOOK_SECRET', ''),
+});

@@ -1,0 +1,130 @@
+{
+    "create": {
+        "success": "Tournament created successfully."
+    },
+    "get": {
+        "success": "Tournament details retrieved successfully.",
+        "all": {
+            "success": "All tournaments retrieved successfully"
+        },
+        "details": {
+            "success": "Tournament details retrieved successfully"
+        }
+    },
+    "list": {
+        "success": "Tournaments retrieved successfully."
+    },
+    "round": {
+        "create": {
+            "success": "Round created successfully.",
+            "error": "Failed to create round."
+        },
+        "simulate": {
+            "error": "Error simulating tournament round"
+        }
+    },
+    "rounds": {
+        "validation": {
+            "preliminary_not_supported": "Preliminary rounds are not supported for this tournament type.",
+            "duplicate_preliminary": "Only one preliminary round is allowed per tournament.",
+            "preliminary_required": "A preliminary round is required for this tournament configuration.",
+            "duplicate_main": "Only one main round is allowed per tournament."
+        }
+    },
+    "validation": {
+        "tournament_not_found": "Tournament not found.",
+        "unauthorized": "You are not authorized to perform this action",
+        "missing_shared_config_round_group": "Shared configuration details (gameMode, startOption, endOption, restPointHandling) are required when rules are the same for all rounds.",
+        "round_rule_variation_warning": "Please specify how each round differs when rules are not the same.",
+        "round_settings_mismatch": "The number of provided round settings does not match the expected number of rounds ({rounds}).",
+        "duplicate_round_numbers": "Duplicate round numbers found in individual round settings.",
+        "team_interest_not_allowed": "Team interest is only allowed for DOUBLES tournaments.",
+        "round_not_found": "Round not found.",
+        "settings_not_found": "Tournament settings not found.",
+        "owner_mismatch": "You are not the owner of this tournament.",
+        "invalid_host_user_ids": "Invalid host user IDs provided.",
+        "qualifying_teams_exceed_total": "Number of qualifying teams cannot exceed total participants.",
+        "qualifying_teams_required": "Number of qualifying teams is required when qualifying rounds are enabled and must be between 2 and total participants.",
+        "invalid_participants_for_group_stage": "Invalid number of participants for group stage tournament. Participants must be evenly divisible by group size, or the remainder must be at least 2.",
+        "invalid_participants_for_ko": "Invalid number of participants for knockout tournament. Must be a power of 2 (2, 4, 8, 16, 32, etc.).",
+        "minimum_participants_for_ko_level": "KO Level {koLevel} requires minimum {minimumRequired} participants, but only {participants} provided.",
+        "no_preliminary_round": "No preliminary round found for this tournament.",
+        "no_main_round": "No main round found for this tournament.",
+        "minimum_2_participants": "Minimum 2 participants are required for this tournament type.",
+        "scratch_group_main_only": "Scratch group rounds are only allowed for MAIN rounds, not PRELIMINARY rounds.",
+        "user_class_not_allowed": "User with class '{userClass}' is not allowed. Tournament allows classes from {allowedFrom} to {allowedTo}.",
+        "league_restriction_failed": "Participants do not meet tournament league restrictions.",
+        "insufficient_participants_same_class": "All participants must have the same class."
+    },
+    "success": {
+        "hosts_updated": "Tournament hosts updated successfully."
+    },
+    "repeat_success": "Tournament repeated successfully.",
+    "interest": {
+        "teams_success": "Interest for teams expressed successfully.",
+        "users_success": "Interest for users expressed successfully.",
+        "batch": {
+            "teams_partial_success": "Team interests processed with some errors.",
+            "users_partial_success": "User interests processed with some errors.",
+            "list_success": "Interested users and teams retrieved successfully."
+        }
+    },
+    "participants": {
+        "already_set": "Participants for this tournament have already been set.",
+        "none_provided": "No participants provided.",
+        "validation_failed_all": "Validation failed for all provided participants.",
+        "set_success": "Participants set successfully.",
+        "set_partial_success": "Participants processed with some errors.",
+        "set_failed_all_processed": "All processed participants failed to be set.",
+        "set_success_no_action": "Participants set successfully (no action needed).",
+        "minimum_participants_required": "Cannot set only 1 participant. Minimum 2 participants are required for a tournament.",
+        "exceeds_maximum_limit": "Cannot set {current} participants. Maximum allowed is {maximum} participants for this tournament.",
+        "participant_not_found_in_tournament": "Participant not registered in this tournament",
+        "list": {
+            "success": "Participants retrieved successfully."
+        }
+    },
+    "performance_stats": {
+        "fetched": "Performance statistics retrieved successfully."
+    },
+    "engagement": {
+        "interest_success": "Interest marked successfully.",
+        "interest_failed": "Failed to mark interest.",
+        "already_interested": "Already marked as interested.",
+        "already_participating": "Already participating.",
+        "invalid_participant_type": "Invalid participant type provided."
+    },
+    "pin": {
+        "success": "Tournament pinned successfully.",
+        "already_pinned": "Tournament is already pinned.",
+        "not_pinned": "Tournament not pinned by user."
+    },
+    "unpin": {
+        "success": "Tournament unpinned successfully."
+    },
+    "match": {
+        "validation": {
+            "match_already_completed": "Match already completed.",
+            "admin_host_only_allowed_for_turn": "You are not authorized to perform this action.",
+            "double_in_start_required": "Double-In start option requires hitting a double to begin scoring."
+        }
+    },
+    "news": {
+        "fetch": {
+            "success": "Tournament news fetched successfully."
+        }
+    },
+    "not": {
+        "found": "Tournament not found"
+    },
+      "no": {
+    "participants": "No participants found for tournament"
+  },
+  "duration": {
+    "hours": "hours",
+    "hour": "hour",
+    "minutes": "minutes",
+    "minute": "minute",
+    "summary": "The tournament comprises {totalMatches} games. The estimated duration of the tournament is {duration}."
+  }
+}

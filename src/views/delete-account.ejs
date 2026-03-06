@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= title %></title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    
+    .container {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 450px;
+      padding: 30px;
+      text-align: center;
+    }
+    
+    h1 {
+      color: #dc3545;
+      margin-bottom: 30px;
+    }
+    
+    .form-group {
+      margin-bottom: 25px;
+      text-align: left;
+    }
+    
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+      color: #444;
+    }
+    
+    input[type="email"] {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ced4da;
+      border-radius: 4px;
+      font-size: 16px;
+      box-sizing: border-box;
+      transition: border-color 0.2s;
+    }
+    
+    input[type="email"]:focus {
+      border-color: #dc3545;
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(220,53,69,0.2);
+    }
+    
+    button {
+      background-color: #dc3545;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 500;
+      width: 100%;
+      transition: background-color 0.2s;
+    }
+    
+    button:hover {
+      background-color: #c82333;
+    }
+    
+    .popup {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: white;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      z-index: 1000;
+      width: 350px;
+      text-align: center;
+    }
+    
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: rgba(0,0,0,0.6);
+      z-index: 999;
+    }
+    
+    .popup h2 {
+      color: #28a745;
+      margin-top: 0;
+    }
+    
+    .popup-buttons {
+      margin-top: 20px;
+      text-align: center;
+    }
+    
+    .popup-buttons button {
+      background-color: #007bff;
+      width: auto;
+      min-width: 100px;
+    }
+    
+    .popup-buttons button:hover {
+      background-color: #0069d9;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Delete Account</h1>
+    
+    <form method="POST" action="/delete-account">
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required placeholder="Enter your email">
+      </div>
+      <button type="submit">Delete My Account</button>
+    </form>
+  </div>
+  
+  <% if (locals.success) { %>
+    <div class="overlay" id="overlay"></div>
+    <div class="popup" id="popup">
+      <h2>Success!</h2>
+      <p>Your account (<%= email %>) has been deleted successfully.</p>
+    </div>
+  <% } %>
+
+  <script>
+    // Wait for DOM to be fully loaded
+    document.addEventListener('DOMContentLoaded', function() {
+      // Get elements
+      const overlay = document.getElementById('overlay');
+      const popup = document.getElementById('popup');
+      const closeBtn = document.getElementById('closePopupBtn');
+      
+      // Function to close popup
+      function closePopup() {
+        console.log('Close popup function called');
+        if (overlay) overlay.style.display = 'none';
+        if (popup) popup.style.display = 'none';
+      }
+      
+      // Add click event to button
+      if (closeBtn) {
+        console.log('Adding event listener to close button');
+        closeBtn.addEventListener('click', closePopup);
+      }
+      
+      // Add click event to overlay
+      if (overlay) {
+        overlay.addEventListener('click', closePopup);
+      }
+    });
+  </script>
+</body>
+</html> 

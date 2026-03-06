@@ -1,0 +1,73 @@
+{
+    "create": {
+        "success": "Team created successfully"
+    },
+    "update": {
+        "success": "Team updated successfully"
+    },
+    "image": {
+        "update": {
+            "success": "Team image updated successfully"
+        },
+        "delete": {
+            "success": "Team image deleted successfully"
+        }
+    },
+    "delete": {
+        "success": "Team deleted successfully"
+    },
+    "requests": {
+        "send": {
+            "success": "Team requests sent successfully"
+        },
+        "accept": {
+            "success": "Team request accepted successfully"
+        },
+        "reject": {
+            "success": "Team request rejected successfully"
+        },
+        "not_invited": "You are not invited to this team"
+    },
+    "tournaments": {
+        "get": {
+            "success": "Tournaments retrieved successfully"
+        },
+        "interested": {
+            "success": "Tournaments added to interested list successfully"
+        }
+    },
+    "notification": {
+        "update": {
+            "success": "Team notifications updated successfully"
+        }
+    },
+    "users": {
+        "get": {
+            "success": "Users retrieved successfully"
+        }
+    },
+    "get": {
+        "success": "Teams retrieved successfully"
+    },
+    "details": {
+        "get": {
+            "success": "Team details retrieved successfully"
+        }
+    },
+    "team_not_found": "Team not found",
+    "lookingForMembers": {
+        "update": {
+            "success": "Looking for members status updated successfully"
+        }
+    },
+    "interested_tournaments": {
+        "get": {
+            "success": "Interested tournaments retrieved successfully"
+        }
+    },
+    "withdraw_interest": {
+        "success": "Team interest withdrawn successfully",
+        "not_allowed_status": "Cannot withdraw interest: Tournament is not in scheduled status",
+        "not_interested": "Team has not expressed interest in this tournament"
+    }
+}

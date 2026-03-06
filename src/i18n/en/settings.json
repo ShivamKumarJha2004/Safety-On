@@ -1,0 +1,8 @@
+{
+    "update": {
+        "success": "Settings updated successfully"
+    },
+    "get": {
+        "success": "Settings retrieved successfully"
+    }
+} 

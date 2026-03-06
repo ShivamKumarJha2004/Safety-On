@@ -1,0 +1,11 @@
+{
+    "data": {
+        "success": "Startseitendaten erfolgreich abgerufen"
+    },
+    "events": {
+        "success": "Startseitenereignisse erfolgreich abgerufen"
+    },
+    "tournaments": {
+        "success": "Startseitenturniere erfolgreich abgerufen"
+    }
+} 

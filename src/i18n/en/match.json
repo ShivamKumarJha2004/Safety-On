@@ -1,0 +1,17 @@
+{
+    "validation": {
+        "invalid_match_id_format": "Invalid match ID format provided.",
+        "match_not_found": "Match not found.",
+        "match_already_completed": "Match already completed.",
+        "winner_must_be_participant": "Winner must be one of the match participants.",
+        "participants_must_match": "Provided participants must match the match participants.",
+        "missing_game_rules": "Match is missing game rules configuration.",
+        "scores_cannot_be_negative": "Scores cannot be negative.",
+        "scores_exceed_maximum": "Scores cannot exceed the maximum required to win ({maxScore} {scoreType}).",
+        "both_players_cannot_win": "Both players cannot have winning scores simultaneously in {scoreType}."
+    },
+    "success": {
+        "turn_recorded": "Turn recorded successfully and match updated.",
+        "scratch_points_updated": "Scratch points updated successfully."
+    }
+}

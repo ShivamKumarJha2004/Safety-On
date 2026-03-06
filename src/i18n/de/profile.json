@@ -1,0 +1,34 @@
+{
+    "update": {
+        "success": "Profil erfolgreich aktualisiert"
+    },
+    "image": {
+        "update": {
+            "success": "Profilbild erfolgreich aktualisiert"
+        },
+        "delete": {
+            "success": "Profilbild erfolgreich gelöscht"
+        }
+    },
+    "get": {
+        "success": "Profil erfolgreich abgerufen"
+    },
+    "location": {
+        "update": {
+            "success": "Standort erfolgreich aktualisiert"
+        },
+        "validation": {
+            "invalid_latitude": "Breitengrad muss zwischen -90 und 90 Grad liegen",
+            "invalid_longitude": "Längengrad muss zwischen -180 und 180 Grad liegen"
+        }
+    },
+    "lookingForTeam": {
+        "update": {
+            "success": "Status 'Suche nach Team' erfolgreich aktualisiert"
+        }
+    },
+    "validation": {
+        "username_already_exists": "Benutzername ist bereits vergeben. Bitte wählen Sie einen anderen Benutzernamen.",
+        "username_required_for_first_time": "Benutzername ist erforderlich."
+    }
+}
